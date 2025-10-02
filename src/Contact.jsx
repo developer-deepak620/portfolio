@@ -49,6 +49,7 @@ function Contact() {
                 type="text"
                 name="name"
                 id="name"
+                required
               />
             </div>
             <div className="mb-4">
@@ -59,6 +60,7 @@ function Contact() {
                 name="email"
                 id="email"
                 type="email"
+                required
               />
             </div>
             <div className="mb-4">
@@ -69,6 +71,7 @@ function Contact() {
                 placeholder="Enter your message"
                 name="message"
                 id="message"
+                required
               ></textarea>
             </div>
             <button
